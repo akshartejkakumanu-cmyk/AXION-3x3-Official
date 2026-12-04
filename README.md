@@ -1,23 +1,22 @@
-# AXION 3x3 & 4-in-1 Precision Tuning System
+# AXION 3x3 & 4-in-1 Tuning Key
 
-**Official R&D Concept & Timestamp Record**  
-**Designer:** Akshar  
-**Date:** December 3, 2026  
+Concept and CAD design by Akshar  
+December 4, 2026
 
----
+## About AXION
+AXION is a 56.0 mm WCA-legal 3x3 speedcube concept built for standard 2-part open-shut injection molding (PC-ABS, PC-GF30, POM-PTFE, and Zamak-3) with zero mold undercuts, targeting a ~$6.00 to $7.50 factory BOM.
 
-## Overview
-**AXION** is a WCA-legal (`56.0 mm`), DFM-optimized (Design for Manufacturing) flagship 3x3 speedcube architecture paired with a dedicated **4-in-1 Precision Tuning Key**. Engineered for standard 2-part open-shut injection molding (`PC-ABS`, `PC-GF30`, `POM-PTFE`, and die-cast `Zamak-3`) with zero mold undercuts at an estimated **~$6.00–$7.50 USD factory BOM**, AXION combines sub-60g MagLev speed with heavy-duty drop durability and 100% zero-disassembly weight and magnet tuning.
+I designed it to fix the biggest annoyances on current flagships: cubes that stay half-turned on sloppy fingertricks, 8-step magnet dials where clicks barely feel different, tension nuts that drift over thousands of solves, and pieces that either pop on loose settings or need a screwdriver to take apart.
 
-## Core Performance Benchmarks
-* **Zero-Start-Drag + Full `45°` Auto-Alignment:** Contactless MagLev suspension and low-friction thrust washers paired with a progressive magnetic core curve—eliminating initial turn resistance while snapping layers cleanly into alignment past `45°`.
-* **Extreme Corner Cutting + Zero-Pop `45°` Pinch-Release Edges:** `55°+` forward / `35°+` reverse corner cutting with anti-pop structural lockup during high-TPS solves, yet any edge removes tool-free in 1 second when pinched at `45°`.
-* **Air-Gap Friction Relief + Straight-Tracking `M`-Slices:** Hollowed internal rail geometry minimizes flat-plastic suction while keeping fast `M2` and `M'` slices straight without cross-turn bumps.
-* **4-Step High-Contrast Neon Corner Magnet Dials:** Replaces subtle micro-clicks with **4 distinct, wide-throw magnetic settings** (**Neon Cyan / Acid Lime / Solar Orange / Hot Magenta**) hidden cleanly inside the corner base—100% WCA-legal during solves and instantly readable via tool-free edge removal.
-* **Drift-Proof Ratchet Core + Drop-In Magnetic Weight Disks:** Square-cut `1–6` core clicks prevent tension drift over tens of thousands of solves, paired with undercut-free magnetic weight tiers (`~58.0 g` Aero / `~61.0 g` Hybrid / `~67.0 g` Ferro-Tank) operated by the **4-in-1 Precision Tuning Key**.
-* **Dual-Zone Hybrid Finish + Drop-Proof Tank Armor:** High-grip UV center faces with micro-satin matte edge bevels over impact-alloy `PC-ABS` shells, ultrasonic seams, solid steel-pinned `PC-GF30` core axes, and stealth matte graphite-smoke internals.
+## Key Features
+* **45° Auto-Alignment + Low Start Drag:** Dual-ring MagLev and POM-PTFE thrust washers paired with a ball-core magnet layout that keeps initial turn resistance low (0°–12°) while snapping layers cleanly into place past 45°.
+* **55°+ / 35°+ Corner Cutting + Pinch-Release Edges:** Wide T-wing torpedoes block mid-solve pops even on loose settings, while any edge pops out tool-free in one second when pinched at 45°.
+* **Straight-Tracking M-Slices:** Hollowed internal rail tracks cut flat-plastic drag and keep fast M2 and M' slices straight without catching on normal R or U turns.
+* **4-Step Neon Corner Magnet Dials:** Replaces tiny micro-clicks with 4 wide-throw settings (Neon Cyan, Acid Lime, Solar Orange, Hot Magenta) hidden inside the corner base so it stays 100% WCA-legal during solves.
+* **Drift-Proof Ratchet Core + Drop-In Weight Disks:** Square-tooth 1–6 adjustment clicks prevent tension drift, paired with drop-in magnetic weight disks (~58 g Aero, ~61 g Hybrid, ~67 g Ferro-Tank) and a 4-in-1 tuning key.
+* **Dual-Zone Finish + Drop Durability:** Glossy UV center faces with matte edge bevels over 0.95 mm PC-ABS shells, ultrasonic seams, solid steel center pins, and dark matte graphite internals.
 
-## R&D & Prototype Collaboration
-Full parametric CAD files (`.scad` / `.stl`), dimensional stack-ups, and internal assemblies are held in a private vault and available to speedcube manufacturers and R&D teams upon execution of the **Mutual Non-Disclosure & Non-Use Agreement** (`AXION_Mutual_NDA.md`).
+## CAD Files & R&D Inquiries
+Full parametric OpenSCAD/STL files and tolerance specs are stored privately and available to cube manufacturers after signing the Mutual Non-Disclosure and Non-Use Agreement (`AXION_Mutual_NDA.md`).
 
-*All rights reserved © 2026 Akshar.*
+Copyright © 2026 Akshar. All rights reserved.
